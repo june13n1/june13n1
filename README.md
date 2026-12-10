@@ -12,6 +12,14 @@ Türkiye'de doğalgaz, elektrik ve su faturalarının pahalı kademeye geçmesin
 
 *Utility-tier tracker for Turkish households: per-province gas limits, a weather-driven daily plan fitted to your own meter readings, and the new yearly electricity cap.*
 
+#### Diğer proje
+
+**[kontrast](https://github.com/june13n1/kontrast)** · [canlı demo](https://june13n1.github.io/kontrast/) · [testler](https://june13n1.github.io/kontrast/testler.html)
+
+İki rengin WCAG 2.2 kontrast oranını ölçen, AA/AAA eşiklerini tek tek gösteren ve hedefe ulaşan en yakın tonu öneren tarayıcı aracı. Renk motoru 59 testle doğrulanıyor; sunucusuz, bağımlılıksız, çevrimdışı çalışıyor.
+
+*WCAG 2.2 contrast checker that finds the nearest passing color. 59 tests; no server, no dependencies.*
+
 #### Kullandıklarım
 
 JavaScript · HTML/CSS · Python · Node.js (test) · GitHub Actions
