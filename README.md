@@ -1,6 +1,7 @@
-### Merhaba, ben Salih 👋
+### Hi 
+My name is Giovanni Giorgio, but everybody calls me Giorgio 👋
 
-Part-time developer. Gerçek bir derdi çözen, küçük ve bitmiş araçlar yapıyorum.
+
 
 *Part-time developer building small, finished tools that solve real everyday problems.*
 
